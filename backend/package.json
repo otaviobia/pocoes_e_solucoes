@@ -1,0 +1,19 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Backend do projeto da loja \"Poções e Soluções\"",
+  "license": "ISC",
+  "author": "Otávio Biagioni - 15482604",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",       // criptografia para guardar senha de admin
+    "express": "^5.2.1",      // framework para api rest
+    "jsonwebtoken": "^9.0.3", // geração de tokens para autenticação de admin
+    "sequelize": "^6.37.8",   // orm para comunicação com sqlite
+    "sqlite3": "^6.0.1"       // sgdb local
+  }
+}
