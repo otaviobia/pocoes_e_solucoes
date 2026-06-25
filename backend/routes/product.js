@@ -1,6 +1,6 @@
 import express from 'express';
 import Product from '../models/Product.js';
-import { authorizeAdmin } from '../middlewares/authMiddleware.js';
+import { authorizeAdmin } from '../middlewares/auth.js';
 
 const router = express.Router();
 
